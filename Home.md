@@ -21,4 +21,8 @@ Recruitment and acquisition centres are uniquely identified by a 2-digit string 
 | 13 | OSLO              |
 | 14 | BERGEN            |
 | 15 | MILAN             |
-| 16 | BRESCIA           |
+| 16 | BRESCIA           |FERNAND-WIDAL
+
+## Patients
+
+Patients are uniquely identified by a 5-digit string, starting with the 2 digits identifying the recruitment centre followed by the 3 digits of the sequence number of patients within their recruitment centre.
