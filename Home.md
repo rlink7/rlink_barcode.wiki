@@ -2,7 +2,7 @@ We discuss patient IDs for the R-LiNK project.
 
 ## Recruitment and acquisition centres
 
-Recruitment and acquisition centres are uniquely identified by an identifier and a standardized name:
+Recruitment and acquisition centres are uniquely identified by a 2-digit string and a standardized name:
 
 | ID | CENTRE            |
 |---:|-------------------|
