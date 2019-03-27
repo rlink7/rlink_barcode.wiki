@@ -7,7 +7,7 @@ Recruitment and acquisition centres are uniquely identified by a 2-digit string 
 | ID | CENTRE            | Site                                                                                                     |
 |---:|-------------------|----------------------------------------------------------------------------------------------------------|
 | 01 | FERNAND-WIDAL     | [Hôpital Fernand-Widal](https://www.aphp.fr/contenu/hopital-fernand-widal), [AP-HP](https://www.aphp.fr) |
-| 02 | COLOMBES          | [[Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier, AP-HP](https://www.aphp.fr)) |
+| 02 | COLOMBES          | [Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier), [AP-HP](https://www.aphp.fr) |
 | 03 | BESANCON          | [Centre hospitalier régionnal universitaire de Besançon](https://www.chu-besancon.fr)                    |
 | 04 | DRESDEN           | [Technische Universität Dresden](https://tu-dresden.de)                                                  |
 | 05 | MUENCHEN          | [Klinikum der Ludwig-Maximilians-Univesität München](https://www.klinikum.uni-muenchen.de)               |
