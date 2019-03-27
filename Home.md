@@ -4,24 +4,24 @@ We discuss patient IDs for the R-LiNK project.
 
 Recruitment and acquisition centres are uniquely identified by a 2-digit string and a standardized name:
 
-| ID | CENTRE            |
-|---:|-------------------|
-| 01 | FERNAND-WIDAL     |
-| 02 | COLOMBES          |
-| 03 | BESANCON          |
-| 04 | DRESDEN           |
-| 05 | MUENCHEN          |
-| 06 | FRANKFURT         |
-| 07 | BARCELONA-IDIBAPS |
-| 08 | BARCELONA-IMIM    |
-| 09 | LONDON            |
-| 10 | NEWCASTLE         |
-| 11 | COPENHAGEN        |
-| 12 | GOTHENBURG        |
-| 13 | OSLO              |
-| 14 | BERGEN            |
-| 15 | MILAN             |
-| 16 | BRESCIA           |FERNAND-WIDAL
+| ID | CENTRE            | Site                                                                                  |
+|---:|-------------------|---------------------------------------------------------------------------------------|
+| 01 | FERNAND-WIDAL     | AP-HP, [Hôpital Fernand-Widal](https://www.aphp.fr/contenu/hopital-fernand-widal)     |
+| 02 | COLOMBES          | AP-HP, [Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier)     |
+| 03 | BESANCON          | [Centre hospitalier régionnal universitaire de Besançon](https://www.chu-besancon.fr) |
+| 04 | DRESDEN           | [Technische Universität Dresden](https://tu-dresden.de)                               |
+| 05 | MUENCHEN          | [LMU München](https://www.uni-muenchen.de)                                            |
+| 06 | FRANKFURT         | [Goethe-Universität Frankfurt](http://www.uni-frankfurt.de)                           |
+| 07 | BARCELONA-IDIBAPS | [Institut d'Investigacions Biomèdiques August Pi i Sunyer](http://www.idibaps.org)    |
+| 08 | BARCELONA-IMIM    | [Institut Hospital del Mar d'Investigacions Mèdiques](https://www.imim.es)            |
+| 09 | LONDON            | [King's College London](https://www.kcl.ac.uk)                                        |
+| 10 | NEWCASTLE         | [Newcastle University](https://www.ncl.ac.uk)                                         |
+| 11 | COPENHAGEN        |                                                                                       |
+| 12 | GOTHENBURG        | [Göteborgs universitet](https://www.gu.se)                                            |
+| 13 | OSLO              | [Universitetet i Oslo](https://www.uio.no)                                            |
+| 14 | BERGEN            |                                                                                       |
+| 15 | MILAN             | [Università degli Studi di Milano](http://www.unimi.it)                               |
+| 16 | BRESCIA           |                                                                                       |
 
 ## Patients
 
