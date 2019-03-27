@@ -11,12 +11,12 @@ Recruitment and acquisition centres are uniquely identified by a 2-digit string 
 | 03 | BESANCON          | [Centre hospitalier régionnal universitaire de Besançon](https://www.chu-besancon.fr) |
 | 04 | DRESDEN           | [Technische Universität Dresden](https://tu-dresden.de)                               |
 | 05 | MUENCHEN          | [LMU München](https://www.uni-muenchen.de)                                            |
-| 06 | FRANKFURT         | [Goethe-Universität Frankfurt](http://www.uni-frankfurt.de)                           |
+| 06 | FRANKFURT         | [Universitätsklinikum Frankfurt am Main](https://www.kgu.de)                          |
 | 07 | BARCELONA-IDIBAPS | [Institut d'Investigacions Biomèdiques August Pi i Sunyer](http://www.idibaps.org)    |
 | 08 | BARCELONA-IMIM    | [Institut Hospital del Mar d'Investigacions Mèdiques](https://www.imim.es)            |
 | 09 | LONDON            | [King's College London](https://www.kcl.ac.uk)                                        |
 | 10 | NEWCASTLE         | [Newcastle University](https://www.ncl.ac.uk)                                         |
-| 11 | COPENHAGEN        |                                                                                       |
+| 11 | COPENHAGEN        | [Københavns Universitet](https://www.ku.dk)                                           |
 | 12 | GOTHENBURG        | [Göteborgs universitet](https://www.gu.se)                                            |
 | 13 | OSLO              | [Universitetet i Oslo](https://www.uio.no)                                            |
 | 14 | BERGEN            |                                                                                       |
