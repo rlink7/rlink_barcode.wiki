@@ -1,6 +1,8 @@
-We discuss patient IDs of the R-LiNK project.
+We discuss patient IDs for the R-LiNK project.
 
 ## Recruitment and acquisition centres
+
+Recruitment and acquisition centres are uniquely identified by an identifier and a standardized name:
 
 | ID | CENTRE            |
 |---:|-------------------|
