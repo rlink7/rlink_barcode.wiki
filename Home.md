@@ -1,10 +1,10 @@
 We discuss patient IDs for the R-LiNK project.
 
-## Recruitment and acquisition centres
+## Recruitment and acquisition sites
 
-Recruitment and acquisition centres are uniquely identified by a 2-digit string and a standardized name:
+Recruitment and acquisition sites are uniquely identified by a 2-digit string and a standardized name:
 
-| ID | CENTRE            | Site                                                                                                     |
+| ID | NAME              | Acquisition site                                                                                         |
 |---:|-------------------|----------------------------------------------------------------------------------------------------------|
 | 01 | FERNAND-WIDAL     | [Hôpital Fernand-Widal](https://www.aphp.fr/contenu/hopital-fernand-widal), [AP-HP](https://www.aphp.fr) |
 | 02 | COLOMBES          | [Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier), [AP-HP](https://www.aphp.fr) |
