@@ -1,4 +1,4 @@
-We discuss patient IDs for the R-LiNK project.
+We discuss patient IDs for the [R-LiNK project](https://rlink.eu.com).
 
 ## Recruitment and acquisition sites
 
