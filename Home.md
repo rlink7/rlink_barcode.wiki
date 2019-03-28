@@ -5,7 +5,7 @@ We discuss patient IDs for the R-LiNK project.
 Recruitment and acquisition sites are uniquely identified by a 2-digit string and a standardized name:
 
 | ID | NAME              | Acquisition site                                                                                         |
-|---:|-------------------|----------------------------------------------------------------------------------------------------------|
+|---:|:------------------|:---------------------------------------------------------------------------------------------------------|
 | 01 | FERNAND-WIDAL     | [Hôpital Fernand-Widal](https://www.aphp.fr/contenu/hopital-fernand-widal), [AP-HP](https://www.aphp.fr) |
 | 02 | COLOMBES          | [Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier), [AP-HP](https://www.aphp.fr) |
 | 03 | BESANCON          | [Centre hospitalier régionnal universitaire de Besançon](https://www.chu-besancon.fr)                    |
