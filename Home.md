@@ -25,23 +25,23 @@ Recruitment and acquisition sites are uniquely identified by a 2-digit string an
 
 ## Patients
 
-Patients are uniquely identified by a 5-digit string, starting with the 2 digits identifying the recruitment centre followed by the 3 digits of the sequence number of patients within their recruitment centre. For example patient 099 in GOTHENBURG would be identified as:
+Patients are uniquely identified by a 5-digit string, starting with the 2 digits identifying the recruitment centre followed by the 3 digits of the sequence number of patients within their recruitment centre. For example patient 99 from GOTHENBURG would be identified as:
 ```
 12099
 ```
 
 ## Time points
 
-The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string:
+The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string, starting with `M` for month:
 
 |  ID | Time point                        |
 |----:|:----------------------------------|
 | M00 | Before lithium initiation         |
-| M00 | 12 weeks after lithium initiation |
+| M03 | 12 weeks after lithium initiation |
 
 ## Samples and individual data
 
-Biological samples and individual data are uniquely identified by an 8-character string, the 5-digit patient identifier followed by the 3-character identifier of the time point. For example samples obtained from patient 099 in GOTHENBURG 12 weeks after lithium initiation would be identified as:
+Biological samples and individual data are uniquely identified by an 8-character string, the 5-digit patient identifier followed by the 3-character identifier of the time point. For example samples obtained from patient 99 from GOTHENBURG 12 weeks after lithium initiation would be identified as:
 ```
 12099M03
 ```
