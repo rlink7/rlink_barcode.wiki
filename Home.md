@@ -34,10 +34,10 @@ Patients are uniquely identified by a 5-digit string, starting with the 2 digits
 
 The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string:
 
-|  ID | Time point                              |
-|----:|:----------------------------------------|
-| M00 | At inclusion, before lithium initiation |
-| M00 | 12 weeks after lithium initiation       |
+|  ID | Time point                        |
+|----:|:----------------------------------|
+| M00 | Before lithium initiation         |
+| M00 | 12 weeks after lithium initiation |
 
 ## Samples and individual data
 
