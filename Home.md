@@ -32,7 +32,7 @@ Patients are uniquely identified by a 5-digit string, starting with the 2 digits
 
 ## Time points
 
-The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string, starting with `M` for month:
+The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string, starting with M for month:
 
 |  ID | Time point                        |
 |----:|:----------------------------------|
