@@ -9,7 +9,7 @@ Recruitment and acquisition sites are uniquely identified by a 2-digit string an
 | 01 | FERNAND-WIDAL     | [AP-HP](https://www.aphp.fr)                            | [Hôpital Fernand-Widal](https://www.aphp.fr/contenu/hopital-fernand-widal)                 |
 | 02 | COLOMBES          | [AP-HP](https://www.aphp.fr)                            | [Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier)                 |
 | 03 | BESANCON          | [INSERM](https://www.inserm.fr)                         | [Centre hospitalier régionnal universitaire de Besançon](https://www.chu-besancon.fr)      |
-| 04 | DRESDEN           | [Technische Universität Dresden](https://tu-dresden.de) |                                                                                            |
+| 04 | DRESDEN           | [Technische Universität Dresden](https://tu-dresden.de) | [Universitätsklinikum Carl Gustav Carus](https://www.uniklinikum-dresden.de)                                                     |
 | 05 | MUENCHEN          | [LMU München](https://www.uni-muenchen.de)              | [Klinikum der Ludwig-Maximilians-Univesität München](https://www.klinikum.uni-muenchen.de) |
 | 06 | FRANKFURT         | [Universitätsklinikum Frankfurt am Main](https://www.kgu.de) |                                                                                       |
 | 07 | BARCELONA-IDIBAPS | [Institut d'Investigacions Biomèdiques August Pi i Sunyer](http://www.idibaps.org) |                                                                 |
