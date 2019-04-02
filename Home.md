@@ -25,14 +25,14 @@ Recruitment and acquisition sites are uniquely identified by a 2-digit string an
 
 ## Patients
 
-Patients are uniquely identified by a 5-digit string, starting with the 2 digits identifying the recruitment centre followed by the 3 digits of the sequence number of patients within their recruitment centre. For example patient 99 from GOTHENBURG would be identified as:
+Patients are uniquely identified by a 6-character string, starting with the 2 digits identifying the recruitment centre followed by a dash and the 3 digits of the sequence number of patients within their recruitment centre. For example patient 99 from _GOTHENBURG_ would be identified as:
 ```
-12099
+12-099
 ```
 
 ## Time points
 
-The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string, starting with M for month:
+The project has two main time points, for MRI acquisition and biological samples collection. Each time point is identified by a 3-character string, starting with _M_ for month:
 
 |  ID | Time point                        |
 |----:|:----------------------------------|
@@ -41,9 +41,9 @@ The project has two main time points, for MRI acquisition and biological samples
 
 ## Samples and data
 
-Biological samples and data collected at a specific point in time are uniquely identified by an 8-character string, the 5-digit patient identifier followed by the 3-character identifier of the time point. For example samples obtained from patient 99 from GOTHENBURG 12 weeks after lithium initiation would be identified as:
+Biological samples and data collected at a specific point in time are uniquely identified by a 10-character string, the 6-character patient identifier followed by a dash and the 3-character identifier of the time point. For example samples obtained from patient 99 from GOTHENBURG 12 weeks after lithium initiation would be identified as:
 ```
-12099M03
+12-099-M03
 ```
 
-Time series are not associated to a specific point in time and are simply identified by the 5-digit patient identifier.
+Time series are not associated to a specific point in time and are simply identified by the 6-character patient identifier.
