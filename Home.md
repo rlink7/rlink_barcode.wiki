@@ -4,7 +4,7 @@ We discuss patient IDs for the [R-LiNK project](https://rlink.eu.com).
 
 Recruitment and acquisition sites are uniquely identified by a 2-digit string and a standardized name:
 
-| ID | NAME              | Sponsor                                                                            | Acquisition site                                                                                                             |
+| ID | NAME              | Sponsor                                                                            | Recruitment and acqusition sites                                                                                             |
 |---:|:------------------|:-----------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------|
 | 01 | FERNAND-WIDAL     | [AP-HP](https://www.aphp.fr)                                                       | [Hôpital Fernand-Widal](https://www.aphp.fr/contenu/hopital-fernand-widal)<br/>[Centre Cardiologique du Nord](http://ccn.fr) |
 | 02 | COLOMBES          | [AP-HP](https://www.aphp.fr)                                                       | [Hôpital Louis-Mourier](https://www.aphp.fr/contenu/hopital-louis-mourier)<br/>[Centre Cardiologique du Nord](http://ccn.fr) |
