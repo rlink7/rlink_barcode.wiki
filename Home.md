@@ -41,7 +41,7 @@ The project has two main time points, for MRI acquisition and biological samples
 
 ## Samples and data
 
-Biological samples and data collected at a specific point in time are uniquely identified by a 10-character string, the 6-character patient identifier followed by a dash and the 3-character identifier of the time point. For example samples obtained from patient 99 from GOTHENBURG 12 weeks after lithium initiation would be identified as:
+Biological samples and data collected at a specific point in time are uniquely identified by a 10-character string, the 6-character patient identifier followed by a dash and the 3-character identifier of the time point. For example samples obtained from patient 99 from _GOTHENBURG_ 12 weeks after lithium initiation would be identified as:
 ```
 12-099-M03
 ```
