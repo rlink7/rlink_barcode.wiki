@@ -46,4 +46,4 @@ Biological samples and data collected at a specific point in time are uniquely i
 05-099-M03
 ```
 
-Time series are not associated to a specific point in time and are simply identified by the 6-character patient identifier.
+On the other hand, time series cannot be associated to a specific point in time and are therefore simply identified by the 6-character patient identifier.
